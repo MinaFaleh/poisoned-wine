@@ -1,0 +1,53 @@
+=== testers = 10 ===
+capacity 3^10 = 59049 (need 1000)
+possible: true
+verified all 1000 barrels: true
+  tester 0: day 0 drinks 0 barrels, day 5 drinks 0 barrels
+  tester 1: day 0 drinks 0 barrels, day 5 drinks 0 barrels
+  tester 2: day 0 drinks 0 barrels, day 5 drinks 0 barrels
+  tester 3: day 0 drinks 382 barrels, day 5 drinks 0 barrels
+  tester 4: day 0 drinks 434 barrels, day 5 drinks 132 barrels
+  tester 5: day 0 drinks 364 barrels, day 5 drinks 272 barrels
+  tester 6: day 0 drinks 344 barrels, day 5 drinks 312 barrels
+  tester 7: day 0 drinks 337 barrels, day 5 drinks 326 barrels
+  tester 8: day 0 drinks 335 barrels, day 5 drinks 330 barrels
+  tester 9: day 0 drinks 334 barrels, day 5 drinks 332 barrels
+  poisoned=0 -> outcomes [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] -> decoded 0
+  poisoned=500 -> outcomes [0, 0, 0, 1, 1, 0, 1, 1, 1, 1] -> decoded 500
+  poisoned=999 -> outcomes [0, 0, 0, 1, 1, 2, 2, 2, 2, 2] -> decoded 999
+
+=== testers = 8 ===
+capacity 3^8 = 6561 (need 1000)
+possible: true
+verified all 1000 barrels: true
+  tester 0: day 0 drinks 0 barrels, day 5 drinks 0 barrels
+  tester 1: day 0 drinks 382 barrels, day 5 drinks 0 barrels
+  tester 2: day 0 drinks 434 barrels, day 5 drinks 132 barrels
+  tester 3: day 0 drinks 364 barrels, day 5 drinks 272 barrels
+  tester 4: day 0 drinks 344 barrels, day 5 drinks 312 barrels
+  tester 5: day 0 drinks 337 barrels, day 5 drinks 326 barrels
+  tester 6: day 0 drinks 335 barrels, day 5 drinks 330 barrels
+  tester 7: day 0 drinks 334 barrels, day 5 drinks 332 barrels
+  poisoned=0 -> outcomes [0, 0, 0, 0, 0, 0, 0, 0] -> decoded 0
+  poisoned=500 -> outcomes [0, 1, 1, 0, 1, 1, 1, 1] -> decoded 500
+  poisoned=999 -> outcomes [0, 1, 1, 2, 2, 2, 2, 2] -> decoded 999
+
+=== testers = 7 ===
+capacity 3^7 = 2187 (need 1000)
+possible: true
+verified all 1000 barrels: true
+  tester 0: day 0 drinks 382 barrels, day 5 drinks 0 barrels
+  tester 1: day 0 drinks 434 barrels, day 5 drinks 132 barrels
+  tester 2: day 0 drinks 364 barrels, day 5 drinks 272 barrels
+  tester 3: day 0 drinks 344 barrels, day 5 drinks 312 barrels
+  tester 4: day 0 drinks 337 barrels, day 5 drinks 326 barrels
+  tester 5: day 0 drinks 335 barrels, day 5 drinks 330 barrels
+  tester 6: day 0 drinks 334 barrels, day 5 drinks 332 barrels
+  poisoned=0 -> outcomes [0, 0, 0, 0, 0, 0, 0] -> decoded 0
+  poisoned=500 -> outcomes [1, 1, 0, 1, 1, 1, 1] -> decoded 500
+  poisoned=999 -> outcomes [1, 1, 2, 2, 2, 2, 2] -> decoded 999
+
+=== testers = 6 ===
+capacity 3^6 = 729 (need 1000)
+possible: false
+

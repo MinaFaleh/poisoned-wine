@@ -1,0 +1,11 @@
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.mpp binary
+*.mp4 binary
+*.apk binary
+*.bin binary
